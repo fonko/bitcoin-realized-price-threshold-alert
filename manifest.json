@@ -1,13 +1,15 @@
 {
   "manifest_version": 3,
   "name": "Alerta Precio Realizado Bitcoin",
-  "version": "1.0.0",
-  "description": "Avisa cuando el precio de Bitcoin está dentro de ±15% de su precio realizado (el icono se pone verde).",
+  "version": "1.1.0",
+  "description": "Avisa cuando el precio de Bitcoin está por debajo de su precio realizado +15% (el icono se pone verde).",
   "permissions": ["alarms", "notifications", "storage"],
   "host_permissions": [
     "https://api.coinbase.com/*",
     "https://api.binance.com/*",
-    "https://bitcoin-data.com/*"
+    "https://bitcoin-data.com/*",
+    "https://data-api.binance.vision/*",
+    "https://mempool.space/*"
   ],
   "background": { "service_worker": "background.js" },
   "action": {
